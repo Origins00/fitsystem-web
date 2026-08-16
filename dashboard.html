@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+    <head>
+
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>FitSystem - Dashboard</title>
+
+        <!-- Bootstrap para algumas utilidades e responsividade -->
+
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+              rel="stylesheet">
+
+        <!-- Biblioteca de ícones -->
+
+        <link rel="stylesheet"
+              href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/components.css">
+        <link rel="stylesheet" href="css/sidebar.css">
+        <link rel="stylesheet" href="css/dashboard.css">
+        <link rel="stylesheet" href="css/responsive.css">
+
+    </head>
+
+    <body>
+
+        <!-- Aqui fica tudo do sistema -->
+
+        <div class="app">
+            
+            <!-- SIDEBAR -->
+            <!-- Menu da esquerda que aparece em todas as telas -->
+            <aside class="sidebar">
+
+                <div class="logo">
+
+                    <i class="fa-solid fa-dumbbell"></i>
+
+                    <h2>FitSystem</h2>
+
+                </div>
+
+                <!-- Navegação principal -->
+
+                <nav>
+
+                    <a href="#" class="active">
+
+                        <i class="fa-solid fa-house"></i>
+
+                        Dashboard
+
+                    </a>
+
+                    <a href="suplementos.html">
+
+                        <i class="fa-solid fa-capsules"></i>
+
+                        Suplementos
+
+                    </a>
+
+                    <a href="evolucao.html">
+
+                        <i class="fa-solid fa-chart-line"></i>
+
+                        Evolução
+
+                    </a>
+
+                    <a href="perfil.html">
+
+                        <i class="fa-solid fa-user"></i>
+
+                        Perfil
+
+                    </a>
+
+                </nav>
+
+                <!-- Rodapé da sidebar -->
+
+                <footer>
+
+                    FitSystem © 2026
+
+                </footer>
+
+            </aside>
+
+            <!-- CONTEÚDO PRINCIPAL -->
+            <!-- Tudo daqui pra baixo muda de uma tela para outra -->
+
+            <main class="content">
+                
+                <!-- HEADER -->
+                <!-- Parte de cima com saudação e usuário -->
+
+                <header>
+                    <div>
+                        <h1>Olá, Marcos!</h1>
+                        <p>
+                            Continue evoluindo hoje!
+                        </p>
+                    </div>
+
+                    <!-- Parte da direita -->
+
+                    <div class="header-right">
+
+                        <!-- Sininho de notificação -->
+
+                        <div class="notification">
+
+                            <i class="fa-solid fa-bell"></i>
+
+                            <span>3</span>
+
+                        </div>
+
+                        <!-- Usuário logado -->
+
+                        <div class="user">
+
+                            <i class="fa-solid fa-circle-user"></i>
+
+                            Marcos Flávio
+
+                        </div>
+
+                    </div>
+
+                </header>
+
+                <!-- CARDS PRINCIPAIS -->
+                <!-- Aqui ficam as informações rápidas do usuário -->
+
+                <section class="cards">
+
+                    <!-- Peso -->
+
+                    <div class="card">
+
+                        <i class="fa-solid fa-weight-scale"></i>
+
+                        <h3>Peso Atual</h3>
+
+                        <h2>81 Kg</h2>
+
+                        <p class="status positivo">
+
+                            +2 Kg no último mês
+
+                        </p>
+
+                    </div>
+
+                    <!-- Objetivo -->
+
+                    <div class="card">
+
+                        <i class="fa-solid fa-bullseye"></i>
+
+                        <h3>Objetivo</h3>
+
+                        <h2>Hipertrofia</h2>
+
+                        <p class="status">
+
+                            Meta ativa
+
+                        </p>
+
+                    </div>
+
+                    <!-- IMC -->
+
+                    <div class="card">
+
+                        <i class="fa-solid fa-heart-pulse"></i>
+
+                        <h3>IMC</h3>
+
+                        <h2>24.5</h2>
+
+                        <p class="status">
+
+                            Faixa saudável
+
+                        </p>
+
+                    </div>
+
+                    <!-- Próximo suplemento -->
+
+                    <div class="card">
+
+                        <i class="fa-solid fa-capsules"></i>
+
+                        <h3>Próximo Suplemento</h3>
+
+                        <h2>Creatina</h2>
+
+                        <p class="status">
+
+                            08:00 da manhã
+
+                        </p>
+
+                    </div>
+
+                    <!-- Água -->
+                    <!-- Esse aqui deixa o dashboard mais completo visualmente -->
+
+                    <div class="card">
+
+                        <i class="fa-solid fa-glass-water"></i>
+
+                        <h3>Consumo de Água</h3>
+
+                        <h2>2.4 L</h2>
+
+                        <p class="status">
+
+                            Meta diária
+
+                        </p>
+
+                    </div>
+
+                </section>
+
+                <!-- PARTE DE BAIXO -->
+                <!-- Aqui ficam os dois painéis grandes -->
+
+                <section class="bottom">
+
+                    <!-- EVOLUÇÃO -->
+                    <!-- Card grandão do gráfico -->
+
+                    <div class="grafico">
+
+                        <!-- Cabeçalho do gráfico -->
+
+                        <div class="panel-header">
+
+                            <div>
+
+                                <h2>
+
+                                    <i class="fa-solid fa-chart-line"></i>
+
+                                    Evolução Física
+
+                                </h2>
+
+                                <p>
+
+                                    Últimos 5 registros
+
+                                </p>
+
+                            </div>
+
+                            <!-- Selinho verde -->
+
+                            <span class="badge-success">
+
+                                +2 Kg
+
+                            </span>
+
+                        </div>
+
+                        <!-- Aqui ficam as barrinhas do gráfico -->
+                        <!-- Cada coluna representa um mês -->
+
+                        <div class="chart">
+
+                            <div class="column">
+
+                                <div class="bar"
+                                     style="height:90px"></div>
+
+                                <span>Mar</span>
+
+                            </div>
+
+                            <div class="column">
+
+                                <div class="bar"
+                                     style="height:120px"></div>
+
+                                <span>Abr</span>
+
+                            </div>
+
+                            <div class="column">
+
+                                <div class="bar"
+                                     style="height:150px"></div>
+
+                                <span>Mai</span>
+
+                            </div>
+
+                            <div class="column">
+
+                                <div class="bar"
+                                     style="height:180px"></div>
+
+                                <span>Jun</span>
+
+                            </div>
+
+                            <!-- Último mês fica destacado -->
+
+                            <div class="column">
+
+                                <div class="bar active"
+                                     style="height:210px"></div>
+
+                                <span>Jul</span>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Barra de progresso da meta -->
+
+                        <div class="goal">
+
+                            <div class="goal-info">
+
+                                <span>
+
+                                    Meta de Hipertrofia
+
+                                </span>
+
+                                <span>
+
+                                    78%
+
+                                </span>
+
+                            </div>
+
+                            <div class="goal-bar">
+
+                                <div class="goal-fill"></div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- SUPLEMENTOS -->
+                    <!-- Linha do tempo dos suplementos de hoje -->
+
+                    <div class="lista">
+
+                        <h2>
+
+                            <i class="fa-solid fa-capsules"></i>
+
+                            Suplementos Hoje
+
+                        </h2>
+
+                        <div class="timeline">
+
+                            <!-- Já tomou -->
+
+                            <div class="item">
+
+                                <div class="circle done"></div>
+
+                                <div>
+
+                                    <strong>08:00</strong>
+
+                                    <p>
+
+                                        Creatina ✔
+
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <!-- Está na hora -->
+
+                            <div class="item">
+
+                                <div class="circle current"></div>
+
+                                <div>
+
+                                    <strong>12:00</strong>
+
+                                    <p>
+
+                                        Multivitamínico
+
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <!-- Ainda falta tomar -->
+
+                            <div class="item">
+
+                                <div class="circle"></div>
+
+                                <div>
+
+                                    <strong>18:00</strong>
+
+                                    <p>
+
+                                        Whey Protein
+
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+            </main>
+
+        </div>
+
+        <!-- Scripts -->
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+        <script src="js/dashboard.js"></script>
+
+    </body>
+
+</html>

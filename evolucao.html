@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <!-- Configurações da página -->
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>FitSystem - Evolução</title>
+
+    <!-- Bootstrap -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/sidebar.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-dumbbell"></i>
+
+            <h2>FitSystem</h2>
+
+        </div>
+
+        <nav>
+
+            <a href="dashboard.html">
+
+                <i class="fa-solid fa-house"></i>
+
+                Dashboard
+
+            </a>
+
+            <a href="suplementos.html">
+
+                <i class="fa-solid fa-capsules"></i>
+
+                Suplementos
+
+            </a>
+
+            <a href="#" class="active">
+
+                <i class="fa-solid fa-chart-line"></i>
+
+                Evolução
+
+            </a>
+
+            <a href="perfil.html">
+
+                <i class="fa-solid fa-user"></i>
+
+                Perfil
+
+            </a>
+
+        </nav>
+
+        <footer>
+
+            FitSystem © 2026
+
+        </footer>
+
+    </aside>
+
+    <main class="content">
+
+        <!-- Header -->
+
+        <header>
+
+            <div>
+
+                <h1>
+
+                    Evolução Física
+
+                </h1>
+
+                <p>
+
+                    Acompanhe sua evolução ao longo do tempo.
+
+                </p>
+
+            </div>
+
+            <div class="header-right">
+
+                <div class="notification">
+
+                    <i class="fa-solid fa-bell"></i>
+
+                    <span>1</span>
+
+                </div>
+
+                <div class="user">
+
+                    <i class="fa-solid fa-circle-user"></i>
+
+                    Marcos Flávio
+
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- CARDS DE RESUMO -->
+        <!-- Informações rápidas da evolução do usuário -->
+
+        <section class="cards">
+
+            <!-- Peso -->
+
+            <div class="card">
+
+                <i class="fa-solid fa-weight-scale"></i>
+
+                <h3>Peso Atual</h3>
+
+                <h2>81 Kg</h2>
+
+                <p class="status positivo">
+
+                    +2 Kg no último mês
+
+                </p>
+
+            </div>
+
+            <!-- Altura -->
+
+            <div class="card">
+
+                <i class="fa-solid fa-ruler-vertical"></i>
+
+                <h3>Altura</h3>
+
+                <h2>1,82 m</h2>
+
+                <p class="status">
+
+                    Medida cadastrada
+
+                </p>
+
+            </div>
+
+            <!-- IMC -->
+
+            <div class="card">
+
+                <i class="fa-solid fa-heart-pulse"></i>
+
+                <h3>IMC</h3>
+
+                <h2>24,5</h2>
+
+                <p class="status">
+
+                    Faixa saudável
+
+                </p>
+
+            </div>
+
+            <!-- Objetivo -->
+
+            <div class="card">
+
+                <i class="fa-solid fa-bullseye"></i>
+
+                <h3>Objetivo</h3>
+
+                <h2>Hipertrofia</h2>
+
+                <p class="status">
+
+                    Em andamento
+
+                </p>
+
+            </div>
+
+        </section>
+        
+        <!-- ÁREA DE EVOLUÇÃO -->
+        <!-- Gráfico e histórico -->
+
+        <section class="bottom">
+
+            <div class="grafico">
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <h2>
+
+                            <i class="fa-solid fa-chart-column"></i>
+
+                            Evolução do Peso
+
+                        </h2>
+
+                        <p>
+
+                            Últimos cinco registros
+
+                        </p>
+
+                    </div>
+
+                    <span class="badge-success">
+
+                        +4 Kg
+
+                    </span>
+
+                </div>
+
+                <!-- Barrinhas do gráfico -->
+
+                <div class="chart">
+
+                    <div class="column">
+
+                        <div class="bar"
+                             style="height:90px"></div>
+
+                        <span>Mar</span>
+
+                    </div>
+
+                    <div class="column">
+
+                        <div class="bar"
+                             style="height:120px"></div>
+
+                        <span>Abr</span>
+
+                    </div>
+
+                    <div class="column">
+
+                        <div class="bar"
+                             style="height:150px"></div>
+
+                        <span>Mai</span>
+
+                    </div>
+
+                    <div class="column">
+
+                        <div class="bar"
+                             style="height:180px"></div>
+
+                        <span>Jun</span>
+
+                    </div>
+
+                    <div class="column">
+
+                        <div class="bar active"
+                             style="height:210px"></div>
+
+                        <span>Jul</span>
+
+                    </div>
+
+                </div>
+
+                <!-- Barra da meta -->
+
+                <div class="goal">
+
+                    <div class="goal-info">
+
+                        <span>
+
+                            Meta Anual
+
+                        </span>
+
+                        <span>
+
+                            78%
+
+                        </span>
+
+                    </div>
+
+                    <div class="goal-bar">
+
+                        <div class="goal-fill"></div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- HISTÓRICO -->
+            <!-- Últimos registros do usuário -->
+
+            <div class="lista">
+
+                <h2>
+
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+
+                    Histórico
+
+                </h2>
+
+                <div class="timeline">
+
+                    <div class="item">
+
+                        <div class="circle done"></div>
+
+                        <div>
+
+                            <strong>
+
+                                01/03/2026
+
+                            </strong>
+
+                            <p>
+
+                                Peso: 77 Kg
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="item">
+
+                        <div class="circle done"></div>
+
+                        <div>
+
+                            <strong>
+
+                                01/04/2026
+
+                            </strong>
+
+                            <p>
+
+                                Peso: 78 Kg
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="item">
+
+                        <div class="circle done"></div>
+
+                        <div>
+
+                            <strong>
+
+                                01/05/2026
+
+                            </strong>
+
+                            <p>
+
+                                Peso: 79 Kg
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="item">
+
+                        <div class="circle done"></div>
+
+                        <div>
+
+                            <strong>
+
+                                01/06/2026
+
+                            </strong>
+
+                            <p>
+
+                                Peso: 80 Kg
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="item">
+
+                        <div class="circle current"></div>
+
+                        <div>
+
+                            <strong>
+
+                                01/07/2026
+
+                            </strong>
+
+                            <p>
+
+                                Peso Atual: 81 Kg
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+            </main>
+
+</div>
+
+<!-- Bootstrap -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- JavaScript -->
+
+<script src="js/dashboard.js"></script>
+
+</body>
+
+</html>
